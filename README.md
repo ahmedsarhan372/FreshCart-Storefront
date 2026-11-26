@@ -1,6 +1,6 @@
 # FreshCart Storefront
 
-A responsive grocery e-commerce storefront built with React, TypeScript, and Vite. The app uses the Route Egypt E-commerce API and follows the feature-oriented workflow and tooling used in [SocialMediaApp](https://github.com/ahmedsarhan372/SocialMediaApp).
+A responsive grocery e-commerce storefront built with React, TypeScript, and Vite. The app uses the Route Egypt E-commerce API 
 
 ## Features
 
